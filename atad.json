@@ -1,0 +1,11 @@
+{
+  "template": "atad-2026-2027-v1-go",
+  "name": "Murariu Raluca",
+  "group": "",
+  "student_id": 374821,
+  "email": "maria.murariu@student.upt.ro",
+  "project": 8,
+  "project_title": "Webhook Testing Service",
+  "language": "go",
+  "run_command": "docker run --rm -p 8080:8080 ghcr.io/raluca2409/webhook-testing-service:latest"
+}
